@@ -62,15 +62,6 @@ def lista_produto(nome: str):
         return {'erro': 'produto não econtrado'}
     
 
-#@app.post('/produto')
-#def criar_produto(nome: str, quantidade: int):
-#    if nome in estoque:
-#        return {'mensagem': 'Produto já existe'}
-#    else:
-#        estoque[nome] = quantidade
-#        return {'mensagem': f'Produto {nome} foi adicionado com quantidade {estoque[nome]}'}
-
-
 @app.post('/produto')
 def criar_produto(produto: Produto):
     if produto.nome in estoque:
